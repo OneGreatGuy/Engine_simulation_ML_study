@@ -1,0 +1,2 @@
+activation,output_activation,data_mode,loss_name,worker_name,depth,hidden_layer_size,hidden_layer_sizes,epochs_ran,train_mse,train_rmse,train_mae,train_r2,val_mse,val_rmse,val_mae,val_r2,test_mse,test_rmse,test_mae,test_r2
+prelu,linear,original,MLSE,gpu,10,168,"(168, 168, 168, 168, 168, 168, 168, 168, 168, 168)",296,45.39221846800493,6.737374745997504,4.480871641782173,0.8719260377719702,48.68987622322762,6.977813140463681,4.668115244496773,0.8629920889446816,48.91987580903872,6.994274501979367,4.676062519962984,0.8601460936003605

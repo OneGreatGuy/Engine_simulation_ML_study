@@ -1,0 +1,9 @@
+activation,output_activation,data_mode,loss_name,worker_name,start_idx,step_idx,current_depth,current_width,current_val_rmse,next_depth,next_width,next_val_rmse,temperature,move_reason
+leaky_relu,linear,gaussianized,MLSE,gpu,0,0,10,36,39.097948943746715,10,52,39.10429393849167,0.05,"annealed_worse(prob=0.9968, draw=0.3590)"
+leaky_relu,linear,gaussianized,MLSE,gpu,0,1,10,52,39.10429393849167,10,84,7.0517983606748285,0.04000000000000001,best_improving
+leaky_relu,linear,gaussianized,MLSE,gpu,0,2,10,84,7.0517983606748285,9,116,7.020316033593101,0.03200000000000001,best_improving
+leaky_relu,linear,gaussianized,MLSE,gpu,0,3,9,116,7.020316033593101,9,100,7.051462989772509,0.025600000000000008,"annealed_worse(prob=0.8409, draw=0.4173)"
+leaky_relu,linear,gaussianized,MLSE,gpu,1,0,5,224,21.426089499274337,7,224,6.741104987553187,0.05,best_improving
+leaky_relu,linear,gaussianized,MLSE,gpu,1,1,7,224,6.741104987553187,8,208,6.730053361763618,0.04000000000000001,fallback_best_improving
+leaky_relu,linear,gaussianized,MLSE,gpu,2,0,2,220,11.458109474021413,2,204,10.664437376363724,0.05,best_improving
+leaky_relu,linear,gaussianized,MLSE,gpu,3,0,6,160,39.11991942779381,6,176,6.708267283204046,0.05,best_improving

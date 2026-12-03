@@ -1,0 +1,17 @@
+activation,output_activation,data_mode,loss_name,worker_name,start_idx,step_idx,current_depth,current_width,current_val_rmse,next_depth,next_width,next_val_rmse,temperature,move_reason
+leaky_relu,linear,gaussianized,MAE,gpu,0,0,10,188,5.552351783201608,9,172,4.976682375040745,0.05,best_improving
+leaky_relu,linear,gaussianized,MAE,gpu,0,1,9,172,4.976682375040745,9,204,5.043590871776028,0.04000000000000001,"annealed_worse(prob=0.7145, draw=0.1416)"
+leaky_relu,linear,gaussianized,MAE,gpu,0,2,9,204,5.043590871776028,8,236,4.843983399540143,0.03200000000000001,best_improving
+leaky_relu,linear,gaussianized,MAE,gpu,1,0,4,52,8.304239885949157,5,68,6.593080169575983,0.05,best_improving
+leaky_relu,linear,gaussianized,MAE,gpu,1,1,5,68,6.593080169575983,4,100,5.76097312662696,0.04000000000000001,best_improving
+leaky_relu,linear,gaussianized,MAE,gpu,1,2,4,100,5.76097312662696,5,132,5.534052332446281,0.03200000000000001,best_improving
+leaky_relu,linear,gaussianized,MAE,gpu,1,3,5,132,5.534052332446281,7,132,5.013300362499644,0.025600000000000008,best_improving
+leaky_relu,linear,gaussianized,MAE,gpu,1,4,7,132,5.013300362499644,6,148,5.071326107819056,0.02048000000000001,"annealed_worse(prob=0.5683, draw=0.1660)"
+leaky_relu,linear,gaussianized,MAE,gpu,2,0,8,88,5.885887608004604,9,120,5.198105770678984,0.05,best_improving
+leaky_relu,linear,gaussianized,MAE,gpu,2,1,9,120,5.198105770678984,10,104,5.21529567681882,0.04000000000000001,"annealed_worse(prob=0.9207, draw=0.5204)"
+leaky_relu,linear,gaussianized,MAE,gpu,3,0,8,128,5.464980896069617,8,160,5.0315279098931605,0.05,best_improving
+leaky_relu,linear,gaussianized,MAE,gpu,3,1,8,160,5.0315279098931605,7,192,4.988881650301213,0.04000000000000001,best_improving
+leaky_relu,linear,gaussianized,MAE,gpu,3,2,7,192,4.988881650301213,6,224,4.961772693679141,0.03200000000000001,best_improving
+leaky_relu,linear,gaussianized,MAE,gpu,3,3,6,224,4.961772693679141,7,240,4.811804428118846,0.025600000000000008,best_improving
+leaky_relu,linear,gaussianized,MAE,gpu,3,4,7,240,4.811804428118846,6,240,4.892322768935517,0.02048000000000001,"annealed_worse(prob=0.4417, draw=0.4298)"
+leaky_relu,linear,gaussianized,MAE,gpu,3,5,6,240,4.892322768935517,5,256,4.8992841210517195,0.016384000000000006,"annealed_worse(prob=0.9168, draw=0.7729)"

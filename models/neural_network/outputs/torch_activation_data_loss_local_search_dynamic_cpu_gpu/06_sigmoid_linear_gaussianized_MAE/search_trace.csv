@@ -1,0 +1,16 @@
+activation,output_activation,data_mode,loss_name,worker_name,start_idx,step_idx,current_depth,current_width,current_val_rmse,next_depth,next_width,next_val_rmse,temperature,move_reason
+sigmoid,linear,gaussianized,MAE,gpu,0,0,5,172,18.869772620140964,6,140,18.85153384663456,0.05,best_improving
+sigmoid,linear,gaussianized,MAE,gpu,0,1,6,140,18.85153384663456,5,156,18.85169423968516,0.04000000000000001,"annealed_worse(prob=0.9998, draw=0.0332)"
+sigmoid,linear,gaussianized,MAE,gpu,1,0,7,212,18.915007574269683,8,180,18.860434894051107,0.05,best_improving
+sigmoid,linear,gaussianized,MAE,gpu,1,1,8,180,18.860434894051107,9,148,18.85153384663456,0.04000000000000001,best_improving
+sigmoid,linear,gaussianized,MAE,gpu,1,2,9,148,18.85153384663456,8,148,18.85169423968516,0.03200000000000001,"annealed_worse(prob=0.9997, draw=0.4045)"
+sigmoid,linear,gaussianized,MAE,gpu,2,0,7,104,19.455737470234368,6,136,18.864578114735313,0.05,best_improving
+sigmoid,linear,gaussianized,MAE,gpu,2,1,6,136,18.864578114735313,7,152,18.8533762240969,0.04000000000000001,best_improving
+sigmoid,linear,gaussianized,MAE,gpu,2,2,7,152,18.8533762240969,6,152,18.853418594883244,0.03200000000000001,"annealed_worse(prob=0.9999, draw=0.5860)"
+sigmoid,linear,gaussianized,MAE,gpu,2,3,6,152,18.853418594883244,4,152,18.851588142015874,0.025600000000000008,best_improving
+sigmoid,linear,gaussianized,MAE,gpu,2,4,4,152,18.851588142015874,2,152,16.15081683419003,0.02048000000000001,best_improving
+sigmoid,linear,gaussianized,MAE,gpu,2,5,2,152,16.15081683419003,2,184,15.535819318446803,0.016384000000000006,best_improving
+sigmoid,linear,gaussianized,MAE,gpu,2,6,2,184,15.535819318446803,2,200,15.323937509918588,0.013107200000000006,best_improving
+sigmoid,linear,gaussianized,MAE,gpu,2,7,2,200,15.323937509918588,2,232,15.239498605716651,0.010485760000000005,best_improving
+sigmoid,linear,gaussianized,MAE,gpu,3,0,10,176,18.859500368842106,10,160,18.852636629344953,0.05,best_improving
+sigmoid,linear,gaussianized,MAE,gpu,3,1,10,160,18.852636629344953,9,144,18.854407708800075,0.04000000000000001,"annealed_worse(prob=0.9977, draw=0.5102)"

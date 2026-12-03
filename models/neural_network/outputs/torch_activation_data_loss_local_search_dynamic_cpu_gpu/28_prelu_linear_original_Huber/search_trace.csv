@@ -1,0 +1,20 @@
+activation,output_activation,data_mode,loss_name,worker_name,start_idx,step_idx,current_depth,current_width,current_val_rmse,next_depth,next_width,next_val_rmse,temperature,move_reason
+prelu,linear,original,Huber,gpu,0,0,2,216,14.702900427013411,4,216,7.078222601943554,0.05,best_improving
+prelu,linear,original,Huber,gpu,0,1,4,216,7.078222601943554,6,216,6.005448146871435,0.04000000000000001,best_improving
+prelu,linear,original,Huber,gpu,0,2,6,216,6.005448146871435,7,232,5.8325716098342095,0.03200000000000001,best_improving
+prelu,linear,original,Huber,gpu,0,3,7,232,5.8325716098342095,8,256,5.543711037368231,0.025600000000000008,best_improving
+prelu,linear,original,Huber,gpu,0,4,8,256,5.543711037368231,10,256,5.569362403228743,0.02048000000000001,"annealed_worse(prob=0.7978, draw=0.6052)"
+prelu,linear,original,Huber,gpu,1,0,8,208,6.89704135232643,9,240,5.619750492155921,0.05,best_improving
+prelu,linear,original,Huber,gpu,1,1,9,240,5.619750492155921,8,256,5.543711037368231,0.04000000000000001,best_improving
+prelu,linear,original,Huber,gpu,1,2,8,256,5.543711037368231,10,256,5.569362403228743,0.03200000000000001,"annealed_worse(prob=0.8654, draw=0.5212)"
+prelu,linear,original,Huber,gpu,2,0,3,136,9.567369535343968,5,136,7.34503208430994,0.05,best_improving
+prelu,linear,original,Huber,gpu,2,1,5,136,7.34503208430994,6,136,6.467210682720857,0.04000000000000001,best_improving
+prelu,linear,original,Huber,gpu,2,2,6,136,6.467210682720857,8,136,6.286294783820566,0.03200000000000001,best_improving
+prelu,linear,original,Huber,gpu,2,3,8,136,6.286294783820566,8,168,5.948054860301364,0.025600000000000008,best_improving
+prelu,linear,original,Huber,gpu,2,4,8,168,5.948054860301364,9,184,5.774396140291348,0.02048000000000001,best_improving
+prelu,linear,original,Huber,gpu,2,5,9,184,5.774396140291348,10,216,5.221254675999765,0.016384000000000006,best_improving
+prelu,linear,original,Huber,gpu,2,6,10,216,5.221254675999765,10,232,5.215280096851952,0.013107200000000006,best_improving
+prelu,linear,original,Huber,gpu,3,0,5,172,6.9262501807228904,6,204,6.141157793078465,0.05,best_improving
+prelu,linear,original,Huber,gpu,3,1,6,204,6.141157793078465,7,204,6.069359150518052,0.04000000000000001,best_improving
+prelu,linear,original,Huber,gpu,3,2,7,204,6.069359150518052,8,220,5.604342470184808,0.03200000000000001,best_improving
+prelu,linear,original,Huber,gpu,3,3,8,220,5.604342470184808,9,220,5.576298972388867,0.025600000000000008,best_improving

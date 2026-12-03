@@ -1,0 +1,2 @@
+activation,output_activation,data_mode,loss_name,depth,hidden_layer_size,hidden_layer_sizes,epochs_ran,train_mse,train_rmse,train_mae,train_r2,val_mse,val_rmse,val_mae,val_r2,test_mse,test_rmse,test_mae,test_r2
+sigmoid,linear,original,MAE,3,256,"(256, 256, 256)",600,63.22547773075658,7.951445008975198,5.047974351410906,0.8216095683350292,66.79960408116216,8.173102475875496,5.192154575521571,0.8120333234670183,64.22077866615399,8.013786786916283,5.108604413526751,0.8164033203283647

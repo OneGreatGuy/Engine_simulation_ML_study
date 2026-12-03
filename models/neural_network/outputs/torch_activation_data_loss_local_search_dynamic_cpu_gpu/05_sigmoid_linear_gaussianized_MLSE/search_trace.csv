@@ -1,0 +1,27 @@
+activation,output_activation,data_mode,loss_name,worker_name,start_idx,step_idx,current_depth,current_width,current_val_rmse,next_depth,next_width,next_val_rmse,temperature,move_reason
+sigmoid,linear,gaussianized,MLSE,gpu,0,0,10,28,39.350036605954784,10,20,39.395690510778365,0.05,"annealed_worse(prob=0.9771, draw=0.4949)"
+sigmoid,linear,gaussianized,MLSE,gpu,0,1,10,20,39.395690510778365,8,20,39.423235510272846,0.04000000000000001,"annealed_worse(prob=0.9827, draw=0.1978)"
+sigmoid,linear,gaussianized,MLSE,gpu,0,2,8,20,39.423235510272846,7,52,31.048466238150315,0.03200000000000001,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,0,3,7,52,31.048466238150315,5,52,31.54735876240446,0.025600000000000008,"annealed_worse(prob=0.5338, draw=0.2891)"
+sigmoid,linear,gaussianized,MLSE,gpu,0,4,5,52,31.54735876240446,5,84,28.622481979004718,0.02048000000000001,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,0,5,5,84,28.622481979004718,4,116,27.160762732969324,0.016384000000000006,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,0,6,4,116,27.160762732969324,5,132,25.646862869487446,0.013107200000000006,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,0,7,5,132,25.646862869487446,7,132,25.678668237178716,0.010485760000000005,"annealed_worse(prob=0.8885, draw=0.3105)"
+sigmoid,linear,gaussianized,MLSE,gpu,1,0,9,32,32.951116310909256,9,64,29.737364840828434,0.05,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,1,1,9,64,29.737364840828434,10,96,28.411453665171127,0.04000000000000001,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,1,2,10,96,28.411453665171127,9,112,26.981344301752948,0.03200000000000001,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,1,3,9,112,26.981344301752948,8,144,25.91330573206272,0.025600000000000008,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,1,4,8,144,25.91330573206272,9,176,24.34514826351699,0.02048000000000001,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,1,5,9,176,24.34514826351699,8,208,24.236757279860427,0.016384000000000006,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,1,6,8,208,24.236757279860427,9,224,23.545956510338073,0.013107200000000006,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,1,7,9,224,23.545956510338073,8,256,22.304154035486096,0.010485760000000005,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,2,0,2,176,25.48633369908217,2,208,24.47135472897592,0.05,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,2,1,2,208,24.47135472897592,4,208,24.51408925684321,0.04000000000000001,"annealed_worse(prob=0.9573, draw=0.8478)"
+sigmoid,linear,gaussianized,MLSE,gpu,2,2,4,208,24.51408925684321,5,240,23.387770693075485,0.03200000000000001,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,2,3,5,240,23.387770693075485,4,256,22.34600520836113,0.025600000000000008,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,2,4,4,256,22.34600520836113,2,256,22.536838178611596,0.02048000000000001,"annealed_worse(prob=0.6590, draw=0.6241)"
+sigmoid,linear,gaussianized,MLSE,gpu,3,0,2,100,26.772749228435668,2,132,26.950660201561238,0.05,"annealed_worse(prob=0.8755, draw=0.6211)"
+sigmoid,linear,gaussianized,MLSE,gpu,3,1,2,132,26.950660201561238,3,164,25.36249945909691,0.04000000000000001,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,3,2,3,164,25.36249945909691,2,196,23.78434503105453,0.03200000000000001,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,3,3,2,196,23.78434503105453,3,228,23.667940515388764,0.025600000000000008,best_improving
+sigmoid,linear,gaussianized,MLSE,gpu,3,4,3,228,23.667940515388764,4,256,22.34600520836113,0.02048000000000001,best_improving

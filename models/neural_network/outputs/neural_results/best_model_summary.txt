@@ -1,0 +1,8 @@
+best_model=NN4_interaction_large
+feature_level=interaction
+hidden_layer_sizes=(256, 128, 64)
+alpha=0.001
+learning_rate_init=0.0005
+test_rmse=3.034757
+test_mae=1.829010
+test_r2=0.973671

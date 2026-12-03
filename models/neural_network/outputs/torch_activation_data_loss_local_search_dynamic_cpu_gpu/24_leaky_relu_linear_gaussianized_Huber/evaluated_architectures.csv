@@ -1,0 +1,162 @@
+activation,output_activation,data_mode,loss_name,worker_name,depth,hidden_layer_size,hidden_layer_sizes,status,epochs_ran,best_val_loss,val_rmse
+leaky_relu,linear,gaussianized,Huber,gpu,10,232,"(232, 232, 232, 232, 232, 232, 232, 232, 232, 232)",ok,210,2.943058490753174,4.902793219846158
+leaky_relu,linear,gaussianized,Huber,gpu,9,232,"(232, 232, 232, 232, 232, 232, 232, 232, 232)",ok,199,2.928940534591675,4.966191496843509
+leaky_relu,linear,gaussianized,Huber,gpu,5,188,"(188, 188, 188, 188, 188)",ok,210,3.0419111251831055,4.977519976683139
+leaky_relu,linear,gaussianized,Huber,gpu,7,216,"(216, 216, 216, 216, 216, 216, 216)",ok,210,3.009289026260376,4.981127034914158
+leaky_relu,linear,gaussianized,Huber,gpu,7,232,"(232, 232, 232, 232, 232, 232, 232)",ok,210,2.9544596672058105,4.989458970717532
+leaky_relu,linear,gaussianized,Huber,gpu,10,200,"(200, 200, 200, 200, 200, 200, 200, 200, 200, 200)",ok,210,2.964592456817627,4.992591932915375
+leaky_relu,linear,gaussianized,Huber,gpu,7,220,"(220, 220, 220, 220, 220, 220, 220)",ok,210,2.9451422691345215,4.994309182081258
+leaky_relu,linear,gaussianized,Huber,gpu,9,200,"(200, 200, 200, 200, 200, 200, 200, 200, 200)",ok,210,2.952519416809082,4.999067948440291
+leaky_relu,linear,gaussianized,Huber,gpu,7,168,"(168, 168, 168, 168, 168, 168, 168)",ok,210,3.040148973464966,5.017676077564597
+leaky_relu,linear,gaussianized,Huber,gpu,8,216,"(216, 216, 216, 216, 216, 216, 216, 216)",ok,210,3.0044989585876465,5.039785677643715
+leaky_relu,linear,gaussianized,Huber,gpu,6,188,"(188, 188, 188, 188, 188, 188)",ok,210,3.0543997287750244,5.047277255989249
+leaky_relu,linear,gaussianized,Huber,gpu,6,204,"(204, 204, 204, 204, 204, 204)",ok,209,3.0211851596832275,5.048616939315474
+leaky_relu,linear,gaussianized,Huber,gpu,6,220,"(220, 220, 220, 220, 220, 220)",ok,210,3.0463337898254395,5.052494967285039
+leaky_relu,linear,gaussianized,Huber,gpu,8,200,"(200, 200, 200, 200, 200, 200, 200, 200)",ok,210,2.990389585494995,5.062623790062474
+leaky_relu,linear,gaussianized,Huber,gpu,8,184,"(184, 184, 184, 184, 184, 184, 184, 184)",ok,210,3.0557711124420166,5.106655803942648
+leaky_relu,linear,gaussianized,Huber,gpu,9,216,"(216, 216, 216, 216, 216, 216, 216, 216, 216)",ok,197,3.0731868743896484,5.108638860893803
+leaky_relu,linear,gaussianized,Huber,gpu,6,156,"(156, 156, 156, 156, 156, 156)",ok,210,3.11645245552063,5.1157173027117775
+leaky_relu,linear,gaussianized,Huber,gpu,7,124,"(124, 124, 124, 124, 124, 124, 124)",ok,210,3.1243643760681152,5.117935024676966
+leaky_relu,linear,gaussianized,Huber,gpu,8,156,"(156, 156, 156, 156, 156, 156, 156, 156)",ok,210,3.0627427101135254,5.124303046891028
+leaky_relu,linear,gaussianized,Huber,gpu,4,220,"(220, 220, 220, 220)",ok,210,3.1480562686920166,5.160652532885931
+leaky_relu,linear,gaussianized,Huber,gpu,6,172,"(172, 172, 172, 172, 172, 172)",ok,210,3.1558849811553955,5.177765231437034
+leaky_relu,linear,gaussianized,Huber,gpu,4,204,"(204, 204, 204, 204)",ok,210,3.1458399295806885,5.181374997008963
+leaky_relu,linear,gaussianized,Huber,gpu,8,188,"(188, 188, 188, 188, 188, 188, 188, 188)",ok,210,3.13069486618042,5.184150334511158
+leaky_relu,linear,gaussianized,Huber,gpu,5,204,"(204, 204, 204, 204, 204)",ok,210,3.1300413608551025,5.184219635241796
+leaky_relu,linear,gaussianized,Huber,gpu,9,168,"(168, 168, 168, 168, 168, 168, 168, 168, 168)",ok,210,3.1303133964538574,5.1967398913425775
+leaky_relu,linear,gaussianized,Huber,gpu,4,172,"(172, 172, 172, 172)",ok,210,3.1431188583374023,5.201944437101585
+leaky_relu,linear,gaussianized,Huber,gpu,7,204,"(204, 204, 204, 204, 204, 204, 204)",ok,196,3.161869764328003,5.208241888548627
+leaky_relu,linear,gaussianized,Huber,gpu,5,156,"(156, 156, 156, 156, 156)",ok,210,3.173849582672119,5.209265768180661
+leaky_relu,linear,gaussianized,Huber,gpu,10,248,"(248, 248, 248, 248, 248, 248, 248, 248, 248, 248)",ok,189,3.1314148902893066,5.21163817295467
+leaky_relu,linear,gaussianized,Huber,gpu,7,156,"(156, 156, 156, 156, 156, 156, 156)",ok,210,3.1265921592712402,5.214301211337213
+leaky_relu,linear,gaussianized,Huber,gpu,7,188,"(188, 188, 188, 188, 188, 188, 188)",ok,193,3.2008612155914307,5.23636527342168
+leaky_relu,linear,gaussianized,Huber,gpu,5,140,"(140, 140, 140, 140, 140)",ok,210,3.226214647293091,5.243475328257964
+leaky_relu,linear,gaussianized,Huber,gpu,6,200,"(200, 200, 200, 200, 200, 200)",ok,210,3.1685376167297363,5.3118338585814415
+leaky_relu,linear,gaussianized,Huber,gpu,7,152,"(152, 152, 152, 152, 152, 152, 152)",ok,210,3.1539061069488525,5.315610339097994
+leaky_relu,linear,gaussianized,Huber,gpu,9,256,"(256, 256, 256, 256, 256, 256, 256, 256, 256)",ok,160,3.249786138534546,5.327078601802104
+leaky_relu,linear,gaussianized,Huber,gpu,5,220,"(220, 220, 220, 220, 220)",ok,179,3.2740936279296875,5.330543593865979
+leaky_relu,linear,gaussianized,Huber,gpu,4,156,"(156, 156, 156, 156)",ok,210,3.302664279937744,5.340583230753118
+leaky_relu,linear,gaussianized,Huber,gpu,8,152,"(152, 152, 152, 152, 152, 152, 152, 152)",ok,210,3.308420181274414,5.344620448497367
+leaky_relu,linear,gaussianized,Huber,gpu,10,96,"(96, 96, 96, 96, 96, 96, 96, 96, 96, 96)",ok,210,3.220602512359619,5.346367084550689
+leaky_relu,linear,gaussianized,Huber,gpu,5,124,"(124, 124, 124, 124, 124)",ok,210,3.299710750579834,5.352421830239299
+leaky_relu,linear,gaussianized,Huber,gpu,9,128,"(128, 128, 128, 128, 128, 128, 128, 128, 128)",ok,210,3.2735824584960938,5.3544681013045885
+leaky_relu,linear,gaussianized,Huber,gpu,9,96,"(96, 96, 96, 96, 96, 96, 96, 96, 96)",ok,210,3.265211820602417,5.356797423188659
+leaky_relu,linear,gaussianized,Huber,gpu,4,140,"(140, 140, 140, 140)",ok,210,3.2585954666137695,5.362151240741081
+leaky_relu,linear,gaussianized,Huber,gpu,8,144,"(144, 144, 144, 144, 144, 144, 144, 144)",ok,210,3.241415500640869,5.366310644533531
+leaky_relu,linear,gaussianized,Huber,gpu,7,136,"(136, 136, 136, 136, 136, 136, 136)",ok,210,3.316537380218506,5.371769545663522
+leaky_relu,linear,gaussianized,Huber,gpu,6,140,"(140, 140, 140, 140, 140, 140)",ok,210,3.234793186187744,5.379275884377906
+leaky_relu,linear,gaussianized,Huber,gpu,7,184,"(184, 184, 184, 184, 184, 184, 184)",ok,173,3.2891438007354736,5.3847318535498525
+leaky_relu,linear,gaussianized,Huber,gpu,8,96,"(96, 96, 96, 96, 96, 96, 96, 96)",ok,210,3.3266305923461914,5.385992076034325
+leaky_relu,linear,gaussianized,Huber,gpu,8,120,"(120, 120, 120, 120, 120, 120, 120, 120)",ok,210,3.2782535552978516,5.3867914118281535
+leaky_relu,linear,gaussianized,Huber,gpu,10,144,"(144, 144, 144, 144, 144, 144, 144, 144, 144, 144)",ok,210,3.196324110031128,5.388129000067307
+leaky_relu,linear,gaussianized,Huber,gpu,4,188,"(188, 188, 188, 188)",ok,210,3.3195738792419434,5.388892836687955
+leaky_relu,linear,gaussianized,Huber,gpu,4,124,"(124, 124, 124, 124)",ok,210,3.335712194442749,5.396731825751618
+leaky_relu,linear,gaussianized,Huber,gpu,7,200,"(200, 200, 200, 200, 200, 200, 200)",ok,190,3.237208604812622,5.408763421351509
+leaky_relu,linear,gaussianized,Huber,gpu,7,120,"(120, 120, 120, 120, 120, 120, 120)",ok,210,3.2950024604797363,5.409105243443524
+leaky_relu,linear,gaussianized,Huber,gpu,7,128,"(128, 128, 128, 128, 128, 128, 128)",ok,210,3.325024366378784,5.418828419535898
+leaky_relu,linear,gaussianized,Huber,gpu,8,168,"(168, 168, 168, 168, 168, 168, 168, 168)",ok,210,3.2107560634613037,5.427329871220716
+leaky_relu,linear,gaussianized,Huber,gpu,6,124,"(124, 124, 124, 124, 124, 124)",ok,210,3.320441484451294,5.4354990541629595
+leaky_relu,linear,gaussianized,Huber,gpu,6,136,"(136, 136, 136, 136, 136, 136)",ok,210,3.3267576694488525,5.436315604923609
+leaky_relu,linear,gaussianized,Huber,gpu,5,168,"(168, 168, 168, 168, 168)",ok,194,3.2964704036712646,5.459646911341352
+leaky_relu,linear,gaussianized,Huber,gpu,10,112,"(112, 112, 112, 112, 112, 112, 112, 112, 112, 112)",ok,210,3.333117723464966,5.465978847038685
+leaky_relu,linear,gaussianized,Huber,gpu,9,248,"(248, 248, 248, 248, 248, 248, 248, 248, 248)",ok,164,3.3236615657806396,5.49147773385048
+leaky_relu,linear,gaussianized,Huber,gpu,6,152,"(152, 152, 152, 152, 152, 152)",ok,191,3.356342315673828,5.496606550314654
+leaky_relu,linear,gaussianized,Huber,gpu,10,128,"(128, 128, 128, 128, 128, 128, 128, 128, 128, 128)",ok,210,3.3186874389648438,5.4995069346288386
+leaky_relu,linear,gaussianized,Huber,gpu,6,104,"(104, 104, 104, 104, 104, 104)",ok,210,3.40956974029541,5.536326375254072
+leaky_relu,linear,gaussianized,Huber,gpu,6,184,"(184, 184, 184, 184, 184, 184)",ok,185,3.345219373703003,5.5389596884563455
+leaky_relu,linear,gaussianized,Huber,gpu,5,172,"(172, 172, 172, 172, 172)",ok,190,3.374376058578491,5.56544370711022
+leaky_relu,linear,gaussianized,Huber,gpu,9,112,"(112, 112, 112, 112, 112, 112, 112, 112, 112)",ok,210,3.3893256187438965,5.573388776965472
+leaky_relu,linear,gaussianized,Huber,gpu,9,136,"(136, 136, 136, 136, 136, 136, 136, 136, 136)",ok,199,3.4282894134521484,5.597415643548614
+leaky_relu,linear,gaussianized,Huber,gpu,7,140,"(140, 140, 140, 140, 140, 140, 140)",ok,194,3.4843382835388184,5.600791793046531
+leaky_relu,linear,gaussianized,Huber,gpu,7,104,"(104, 104, 104, 104, 104, 104, 104)",ok,210,3.4466552734375,5.6123473808906725
+leaky_relu,linear,gaussianized,Huber,gpu,9,184,"(184, 184, 184, 184, 184, 184, 184, 184, 184)",ok,161,3.476365566253662,5.621852573498546
+leaky_relu,linear,gaussianized,Huber,gpu,6,120,"(120, 120, 120, 120, 120, 120)",ok,210,3.383650064468384,5.624819910290586
+leaky_relu,linear,gaussianized,Huber,gpu,8,80,"(80, 80, 80, 80, 80, 80, 80, 80)",ok,210,3.4093682765960693,5.629877249710293
+leaky_relu,linear,gaussianized,Huber,gpu,6,88,"(88, 88, 88, 88, 88, 88)",ok,210,3.505747079849243,5.642356563717141
+leaky_relu,linear,gaussianized,Huber,gpu,6,72,"(72, 72, 72, 72, 72, 72)",ok,210,3.500157594680786,5.673566395476058
+leaky_relu,linear,gaussianized,Huber,gpu,7,96,"(96, 96, 96, 96, 96, 96, 96)",ok,210,3.510188579559326,5.674425988088617
+leaky_relu,linear,gaussianized,Huber,gpu,8,136,"(136, 136, 136, 136, 136, 136, 136, 136)",ok,190,3.484349489212036,5.676360964373505
+leaky_relu,linear,gaussianized,Huber,gpu,5,136,"(136, 136, 136, 136, 136)",ok,210,3.476745843887329,5.679679083670676
+leaky_relu,linear,gaussianized,Huber,gpu,5,88,"(88, 88, 88, 88, 88)",ok,210,3.5854721069335938,5.712140886892398
+leaky_relu,linear,gaussianized,Huber,gpu,8,112,"(112, 112, 112, 112, 112, 112, 112, 112)",ok,205,3.52459716796875,5.720496542572808
+leaky_relu,linear,gaussianized,Huber,gpu,5,108,"(108, 108, 108, 108, 108)",ok,210,3.557915449142456,5.766479959221493
+leaky_relu,linear,gaussianized,Huber,gpu,4,108,"(108, 108, 108, 108)",ok,210,3.55210018157959,5.780162457706829
+leaky_relu,linear,gaussianized,Huber,gpu,6,108,"(108, 108, 108, 108, 108, 108)",ok,210,3.5878381729125977,5.79148804315341
+leaky_relu,linear,gaussianized,Huber,gpu,7,80,"(80, 80, 80, 80, 80, 80, 80)",ok,210,3.5791943073272705,5.799851804757106
+leaky_relu,linear,gaussianized,Huber,gpu,4,104,"(104, 104, 104, 104)",ok,210,3.635979652404785,5.823643956359564
+leaky_relu,linear,gaussianized,Huber,gpu,8,248,"(248, 248, 248, 248, 248, 248, 248, 248)",ok,143,3.6072120666503906,5.828174008869875
+leaky_relu,linear,gaussianized,Huber,gpu,7,88,"(88, 88, 88, 88, 88, 88, 88)",ok,210,3.6781842708587646,5.847793460490363
+leaky_relu,linear,gaussianized,Huber,gpu,6,96,"(96, 96, 96, 96, 96, 96)",ok,210,3.5550737380981445,5.863359978296696
+leaky_relu,linear,gaussianized,Huber,gpu,5,120,"(120, 120, 120, 120, 120)",ok,193,3.6221413612365723,5.8913139710312725
+leaky_relu,linear,gaussianized,Huber,gpu,9,144,"(144, 144, 144, 144, 144, 144, 144, 144, 144)",ok,179,3.6392555236816406,5.896720515922462
+leaky_relu,linear,gaussianized,Huber,gpu,8,232,"(232, 232, 232, 232, 232, 232, 232, 232)",ok,156,3.6145529747009277,5.910118296810097
+leaky_relu,linear,gaussianized,Huber,gpu,9,80,"(80, 80, 80, 80, 80, 80, 80, 80, 80)",ok,210,3.629903793334961,5.91574557418128
+leaky_relu,linear,gaussianized,Huber,gpu,8,104,"(104, 104, 104, 104, 104, 104, 104, 104)",ok,199,3.6532344818115234,5.924635324004838
+leaky_relu,linear,gaussianized,Huber,gpu,7,72,"(72, 72, 72, 72, 72, 72, 72)",ok,210,3.734318256378174,5.9797111323265195
+leaky_relu,linear,gaussianized,Huber,gpu,10,256,"(256, 256, 256, 256, 256, 256, 256, 256, 256, 256)",ok,130,3.8459279537200928,6.058986629940383
+leaky_relu,linear,gaussianized,Huber,gpu,8,160,"(160, 160, 160, 160, 160, 160, 160, 160)",ok,148,3.781564474105835,6.103388840565775
+leaky_relu,linear,gaussianized,Huber,gpu,6,168,"(168, 168, 168, 168, 168, 168)",ok,147,3.791196584701538,6.133517502794493
+leaky_relu,linear,gaussianized,Huber,gpu,10,80,"(80, 80, 80, 80, 80, 80, 80, 80, 80, 80)",ok,210,3.795219898223877,6.172562399002391
+leaky_relu,linear,gaussianized,Huber,gpu,8,72,"(72, 72, 72, 72, 72, 72, 72, 72)",ok,210,3.840507745742798,6.175686685439948
+leaky_relu,linear,gaussianized,Huber,gpu,5,92,"(92, 92, 92, 92, 92)",ok,210,3.822906494140625,6.205690877580319
+leaky_relu,linear,gaussianized,Huber,gpu,6,80,"(80, 80, 80, 80, 80, 80)",ok,210,3.8918135166168213,6.216304349262985
+leaky_relu,linear,gaussianized,Huber,gpu,5,104,"(104, 104, 104, 104, 104)",ok,210,3.804412603378296,6.251078771656235
+leaky_relu,linear,gaussianized,Huber,gpu,8,128,"(128, 128, 128, 128, 128, 128, 128, 128)",ok,189,3.8026962280273438,6.324801977005031
+leaky_relu,linear,gaussianized,Huber,gpu,3,188,"(188, 188, 188)",ok,210,3.7942652702331543,6.367683493171284
+leaky_relu,linear,gaussianized,Huber,gpu,10,64,"(64, 64, 64, 64, 64, 64, 64, 64, 64, 64)",ok,210,3.879376173019409,6.3974368418144225
+leaky_relu,linear,gaussianized,Huber,gpu,10,216,"(216, 216, 216, 216, 216, 216, 216, 216, 216, 216)",ok,130,3.9730842113494873,6.448840042623286
+leaky_relu,linear,gaussianized,Huber,gpu,9,160,"(160, 160, 160, 160, 160, 160, 160, 160, 160)",ok,141,3.9958152770996094,6.463502040038379
+leaky_relu,linear,gaussianized,Huber,gpu,6,92,"(92, 92, 92, 92, 92, 92)",ok,172,4.009610176086426,6.484099457249888
+leaky_relu,linear,gaussianized,Huber,gpu,4,92,"(92, 92, 92, 92)",ok,210,4.175207614898682,6.578326837401757
+leaky_relu,linear,gaussianized,Huber,gpu,9,64,"(64, 64, 64, 64, 64, 64, 64, 64, 64)",ok,210,4.118980884552002,6.587006338649741
+leaky_relu,linear,gaussianized,Huber,gpu,7,112,"(112, 112, 112, 112, 112, 112, 112)",ok,155,4.154993057250977,6.606068737643646
+leaky_relu,linear,gaussianized,Huber,gpu,7,172,"(172, 172, 172, 172, 172, 172, 172)",ok,140,4.2001566886901855,6.789690053420164
+leaky_relu,linear,gaussianized,Huber,gpu,7,56,"(56, 56, 56, 56, 56, 56, 56)",ok,210,4.384836673736572,6.918893380945913
+leaky_relu,linear,gaussianized,Huber,gpu,7,64,"(64, 64, 64, 64, 64, 64, 64)",ok,210,4.364180564880371,6.964016640434245
+leaky_relu,linear,gaussianized,Huber,gpu,3,124,"(124, 124, 124)",ok,210,4.324945449829102,7.183658378415411
+leaky_relu,linear,gaussianized,Huber,gpu,4,72,"(72, 72, 72, 72)",ok,210,4.524466514587402,7.209986357273907
+leaky_relu,linear,gaussianized,Huber,gpu,10,160,"(160, 160, 160, 160, 160, 160, 160, 160, 160, 160)",ok,113,4.538647651672363,7.21114741766155
+leaky_relu,linear,gaussianized,Huber,gpu,9,40,"(40, 40, 40, 40, 40, 40, 40, 40, 40)",ok,210,4.515169620513916,7.2381590016907245
+leaky_relu,linear,gaussianized,Huber,gpu,5,76,"(76, 76, 76, 76, 76)",ok,210,4.3275556564331055,7.289941365842196
+leaky_relu,linear,gaussianized,Huber,gpu,5,72,"(72, 72, 72, 72, 72)",ok,210,4.350320816040039,7.30346248258885
+leaky_relu,linear,gaussianized,Huber,gpu,5,60,"(60, 60, 60, 60, 60)",ok,210,4.606899738311768,7.432242619673566
+leaky_relu,linear,gaussianized,Huber,gpu,8,64,"(64, 64, 64, 64, 64, 64, 64, 64)",ok,210,4.460566520690918,7.5451826314267265
+leaky_relu,linear,gaussianized,Huber,gpu,4,76,"(76, 76, 76, 76)",ok,210,4.545377254486084,7.553402951511931
+leaky_relu,linear,gaussianized,Huber,gpu,3,108,"(108, 108, 108)",ok,210,4.6197123527526855,7.571259657732676
+leaky_relu,linear,gaussianized,Huber,gpu,6,64,"(64, 64, 64, 64, 64, 64)",ok,210,4.643916130065918,7.642083541169722
+leaky_relu,linear,gaussianized,Huber,gpu,8,56,"(56, 56, 56, 56, 56, 56, 56, 56)",ok,210,4.537287712097168,7.6796373494927765
+leaky_relu,linear,gaussianized,Huber,gpu,7,40,"(40, 40, 40, 40, 40, 40, 40)",ok,210,4.849527835845947,7.713959641481446
+leaky_relu,linear,gaussianized,Huber,gpu,6,56,"(56, 56, 56, 56, 56, 56)",ok,210,4.647064685821533,7.75166039051679
+leaky_relu,linear,gaussianized,Huber,gpu,5,64,"(64, 64, 64, 64, 64)",ok,210,4.741951942443848,7.754065437444934
+leaky_relu,linear,gaussianized,Huber,gpu,4,60,"(60, 60, 60, 60)",ok,210,4.804090976715088,7.855212576808899
+leaky_relu,linear,gaussianized,Huber,gpu,5,40,"(40, 40, 40, 40, 40)",ok,210,4.896040439605713,7.877596742235709
+leaky_relu,linear,gaussianized,Huber,gpu,7,32,"(32, 32, 32, 32, 32, 32, 32)",ok,210,5.025947093963623,7.891002167700273
+leaky_relu,linear,gaussianized,Huber,gpu,3,92,"(92, 92, 92)",ok,210,4.700674533843994,7.911793249872983
+leaky_relu,linear,gaussianized,Huber,gpu,5,56,"(56, 56, 56, 56, 56)",ok,210,4.643422603607178,7.989492725802864
+leaky_relu,linear,gaussianized,Huber,gpu,6,48,"(48, 48, 48, 48, 48, 48)",ok,210,4.767962455749512,8.030588819735302
+leaky_relu,linear,gaussianized,Huber,gpu,8,48,"(48, 48, 48, 48, 48, 48, 48, 48)",ok,210,5.043339252471924,8.234768731427364
+leaky_relu,linear,gaussianized,Huber,gpu,7,48,"(48, 48, 48, 48, 48, 48, 48)",ok,210,4.9933929443359375,8.236482826038976
+leaky_relu,linear,gaussianized,Huber,gpu,8,40,"(40, 40, 40, 40, 40, 40, 40, 40)",ok,210,5.151538848876953,8.52088934005516
+leaky_relu,linear,gaussianized,Huber,gpu,3,60,"(60, 60, 60)",ok,210,5.166643142700195,8.659959274306221
+leaky_relu,linear,gaussianized,Huber,gpu,6,40,"(40, 40, 40, 40, 40, 40)",ok,210,5.378867149353027,8.665983899197744
+leaky_relu,linear,gaussianized,Huber,gpu,5,32,"(32, 32, 32, 32, 32)",ok,210,5.324073791503906,8.745120862237492
+leaky_relu,linear,gaussianized,Huber,gpu,3,76,"(76, 76, 76)",ok,210,5.435573101043701,8.747196108768298
+leaky_relu,linear,gaussianized,Huber,gpu,4,44,"(44, 44, 44, 44)",ok,210,5.5283637046813965,8.757833986806062
+leaky_relu,linear,gaussianized,Huber,gpu,8,24,"(24, 24, 24, 24, 24, 24, 24, 24)",ok,210,5.692586898803711,8.798323846706452
+leaky_relu,linear,gaussianized,Huber,gpu,3,44,"(44, 44, 44)",ok,210,5.7156548500061035,8.90547569868888
+leaky_relu,linear,gaussianized,Huber,gpu,9,32,"(32, 32, 32, 32, 32, 32, 32, 32, 32)",ok,210,5.696957111358643,9.050314465147395
+leaky_relu,linear,gaussianized,Huber,gpu,6,32,"(32, 32, 32, 32, 32, 32)",ok,210,5.740557670593262,9.071819500355026
+leaky_relu,linear,gaussianized,Huber,gpu,6,24,"(24, 24, 24, 24, 24, 24)",ok,210,5.732940673828125,9.076103704344735
+leaky_relu,linear,gaussianized,Huber,gpu,8,32,"(32, 32, 32, 32, 32, 32, 32, 32)",ok,210,5.863589286804199,9.207647481896943
+leaky_relu,linear,gaussianized,Huber,gpu,7,24,"(24, 24, 24, 24, 24, 24, 24)",ok,210,5.876628398895264,9.261466784579003
+leaky_relu,linear,gaussianized,Huber,gpu,4,28,"(28, 28, 28, 28)",ok,210,6.468857765197754,9.553999762311355
+leaky_relu,linear,gaussianized,Huber,gpu,2,92,"(92, 92)",ok,210,6.366154670715332,9.822476293876491
+leaky_relu,linear,gaussianized,Huber,gpu,2,76,"(76, 76)",ok,210,6.433523654937744,9.8655552814882
+leaky_relu,linear,gaussianized,Huber,gpu,2,60,"(60, 60)",ok,210,6.8157172203063965,10.0964993163405
+leaky_relu,linear,gaussianized,Huber,gpu,8,20,"(20, 20, 20, 20, 20, 20, 20, 20)",ok,210,7.0703511238098145,10.40590724929565
+leaky_relu,linear,gaussianized,Huber,gpu,6,20,"(20, 20, 20, 20, 20, 20)",ok,210,8.347395896911621,11.921497594894912
+leaky_relu,linear,gaussianized,Huber,gpu,2,44,"(44, 44)",ok,210,8.575953483581543,11.954307130730106
+leaky_relu,linear,gaussianized,Huber,gpu,3,28,"(28, 28, 28)",ok,210,10.521432876586914,14.50159932996829
+leaky_relu,linear,gaussianized,Huber,gpu,2,28,"(28, 28)",ok,210,10.923105239868164,14.777022869708814
+leaky_relu,linear,gaussianized,Huber,gpu,7,20,"(20, 20, 20, 20, 20, 20, 20)",ok,210,11.455198287963867,15.360765622055025
+leaky_relu,linear,gaussianized,Huber,gpu,8,256,"(256, 256, 256, 256, 256, 256, 256, 256)",ok,15,14.869536399841309,19.17119529502048

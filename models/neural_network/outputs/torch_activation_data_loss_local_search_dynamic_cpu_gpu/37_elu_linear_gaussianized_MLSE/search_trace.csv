@@ -1,0 +1,10 @@
+activation,output_activation,data_mode,loss_name,worker_name,start_idx,step_idx,current_depth,current_width,current_val_rmse,next_depth,next_width,next_val_rmse,temperature,move_reason
+elu,linear,gaussianized,MLSE,gpu,0,0,6,128,20.88495011527349,7,144,9.202937727973264,0.05,best_improving
+elu,linear,gaussianized,MLSE,gpu,0,1,7,144,9.202937727973264,7,176,8.410809958057644,0.04000000000000001,best_improving
+elu,linear,gaussianized,MLSE,gpu,0,2,7,176,8.410809958057644,7,192,8.415647904065787,0.03200000000000001,"annealed_worse(prob=0.9822, draw=0.3200)"
+elu,linear,gaussianized,MLSE,gpu,0,3,7,192,8.415647904065787,9,192,8.391020680640116,0.025600000000000008,best_improving
+elu,linear,gaussianized,MLSE,gpu,0,4,9,192,8.391020680640116,9,208,8.402322682313352,0.02048000000000001,"annealed_worse(prob=0.9363, draw=0.4046)"
+elu,linear,gaussianized,MLSE,gpu,1,0,9,132,9.246354387273092,9,116,8.799093297263742,0.05,best_improving
+elu,linear,gaussianized,MLSE,gpu,2,0,4,40,39.24464597876776,5,56,14.070568776494321,0.05,best_improving
+elu,linear,gaussianized,MLSE,gpu,2,1,5,56,14.070568776494321,4,88,11.813709520261712,0.04000000000000001,best_improving
+elu,linear,gaussianized,MLSE,gpu,3,0,3,80,14.503783070027437,4,96,12.953778709517785,0.05,fallback_best_improving

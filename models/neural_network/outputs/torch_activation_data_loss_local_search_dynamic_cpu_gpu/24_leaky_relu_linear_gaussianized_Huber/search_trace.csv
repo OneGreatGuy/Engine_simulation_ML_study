@@ -1,0 +1,19 @@
+activation,output_activation,data_mode,loss_name,worker_name,start_idx,step_idx,current_depth,current_width,current_val_rmse,next_depth,next_width,next_val_rmse,temperature,move_reason
+leaky_relu,linear,gaussianized,Huber,gpu,0,0,6,104,5.536326375254072,7,136,5.371769545663522,0.05,fallback_best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,0,1,7,136,5.371769545663522,7,168,5.017676077564597,0.04000000000000001,best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,0,2,7,168,5.017676077564597,8,200,5.062623790062474,0.03200000000000001,"annealed_worse(prob=0.7558, draw=0.6792)"
+leaky_relu,linear,gaussianized,Huber,gpu,0,3,8,200,5.062623790062474,9,232,4.966191496843509,0.025600000000000008,best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,0,4,9,232,4.966191496843509,10,232,4.902793219846158,0.02048000000000001,best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,1,0,3,60,8.659959274306221,4,92,6.578326837401757,0.05,best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,1,1,4,92,6.578326837401757,5,124,5.352421830239299,0.04000000000000001,best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,1,2,5,124,5.352421830239299,6,156,5.1157173027117775,0.03200000000000001,best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,1,3,6,156,5.1157173027117775,5,188,4.977519976683139,0.025600000000000008,best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,1,4,5,188,4.977519976683139,6,188,5.047277255989249,0.02048000000000001,"annealed_worse(prob=0.5044, draw=0.1636)"
+leaky_relu,linear,gaussianized,Huber,gpu,2,0,7,32,7.891002167700273,7,64,6.964016640434245,0.05,best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,2,1,7,64,6.964016640434245,8,96,5.385992076034325,0.04000000000000001,best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,2,2,8,96,5.385992076034325,10,96,5.346367084550689,0.03200000000000001,best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,2,3,10,96,5.346367084550689,9,128,5.3544681013045885,0.025600000000000008,"annealed_worse(prob=0.9425, draw=0.5333)"
+leaky_relu,linear,gaussianized,Huber,gpu,3,0,7,40,7.713959641481446,6,72,5.673566395476058,0.05,best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,3,1,6,72,5.673566395476058,6,104,5.536326375254072,0.04000000000000001,best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,3,2,6,104,5.536326375254072,7,136,5.371769545663522,0.03200000000000001,best_improving
+leaky_relu,linear,gaussianized,Huber,gpu,3,3,7,136,5.371769545663522,7,168,5.017676077564597,0.025600000000000008,best_improving

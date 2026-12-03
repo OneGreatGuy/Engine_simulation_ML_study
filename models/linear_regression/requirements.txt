@@ -1,0 +1,5 @@
+numpy>=2
+pandas
+scikit-learn==1.8.0
+matplotlib==3.10.8
+joblib

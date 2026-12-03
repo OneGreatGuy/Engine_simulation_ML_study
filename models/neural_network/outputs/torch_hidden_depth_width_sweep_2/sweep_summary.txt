@@ -1,0 +1,32 @@
+base_model=NN0_raw_small
+feature_level=raw
+alpha=0.0001
+learning_rate_init=0.001
+max_iter=600
+device=cuda
+size_min=20
+size_max=256
+size_step=8
+depth_values=[2, 3, 4, 5, 6]
+
+best_by_val_rmse:
+  depth=2
+  hidden_layer_size=84
+  hidden_layer_sizes=(84, 84)
+  train_rmse=3.717401
+  train_mae=2.689252
+  train_r2=0.961010
+  val_rmse=4.054947
+  val_mae=2.861339
+  val_r2=0.953732
+
+best_by_val_r2:
+  depth=2
+  hidden_layer_size=84
+  hidden_layer_sizes=(84, 84)
+  train_rmse=3.717401
+  train_mae=2.689252
+  train_r2=0.961010
+  val_rmse=4.054947
+  val_mae=2.861339
+  val_r2=0.953732

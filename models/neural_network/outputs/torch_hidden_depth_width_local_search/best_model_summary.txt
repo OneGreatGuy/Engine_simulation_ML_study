@@ -1,0 +1,24 @@
+base_model=NN0_raw_small
+feature_level=raw
+alpha=0.0001
+learning_rate_init=0.001
+max_iter=600
+device=cuda
+num_random_starts=5
+max_steps_per_start=12
+
+best_model:
+  depth=3
+  hidden_layer_size=156
+  hidden_layer_sizes=(156, 156, 156)
+  epochs_ran=434
+
+validation_metrics:
+  val_rmse=4.068067
+  val_mae=2.844436
+  val_r2=0.953432
+
+test_metrics:
+  test_rmse=4.140584
+  test_mae=2.859765
+  test_r2=0.950987

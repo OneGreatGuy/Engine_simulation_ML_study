@@ -1,0 +1,12 @@
+hidden_layer_sizes=(128, 64)
+n_layers_=4
+n_outputs_=1
+activation=relu
+solver=adam
+alpha=0.0003
+learning_rate_init=0.0007
+max_iter=800
+n_iter_=186
+loss_=0.010070454225191783
+best_validation_score_=0.9654760920223356
+n_features_after_transform=43

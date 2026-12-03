@@ -1,0 +1,19 @@
+activation,output_activation,data_mode,loss_name,worker_name,start_idx,step_idx,current_depth,current_width,current_val_rmse,next_depth,next_width,next_val_rmse,temperature,move_reason
+prelu,linear,gaussianized,Huber,cpu,0,0,7,96,5.209085090545151,7,128,4.725943374781125,0.05,best_improving
+prelu,linear,gaussianized,Huber,cpu,0,1,7,128,4.725943374781125,8,160,4.754496396608314,0.04000000000000001,"annealed_worse(prob=0.8598, draw=0.5855)"
+prelu,linear,gaussianized,Huber,cpu,0,2,8,160,4.754496396608314,8,176,4.692201972473448,0.03200000000000001,best_improving
+prelu,linear,gaussianized,Huber,cpu,0,3,8,176,4.692201972473448,7,208,4.587103571545696,0.025600000000000008,best_improving
+prelu,linear,gaussianized,Huber,cpu,0,4,7,208,4.587103571545696,8,208,4.640759128877144,0.02048000000000001,"annealed_worse(prob=0.5649, draw=0.0513)"
+prelu,linear,gaussianized,Huber,cpu,1,0,4,220,5.22742492553381,5,236,4.660515059187609,0.05,best_improving
+prelu,linear,gaussianized,Huber,cpu,1,1,5,236,4.660515059187609,6,236,4.490617591533925,0.04000000000000001,best_improving
+prelu,linear,gaussianized,Huber,cpu,2,0,3,192,6.489412291189111,5,192,4.817572836609398,0.05,best_improving
+prelu,linear,gaussianized,Huber,cpu,2,1,5,192,4.817572836609398,5,208,4.861939833406788,0.04000000000000001,"annealed_worse(prob=0.7943, draw=0.7516)"
+prelu,linear,gaussianized,Huber,cpu,2,2,5,208,4.861939833406788,7,208,4.587103571545696,0.03200000000000001,best_improving
+prelu,linear,gaussianized,Huber,cpu,3,0,4,20,9.113555114110078,4,52,7.604482105676344,0.05,best_improving
+prelu,linear,gaussianized,Huber,cpu,3,1,4,52,7.604482105676344,5,84,6.8179869277294705,0.04000000000000001,best_improving
+prelu,linear,gaussianized,Huber,cpu,3,2,5,84,6.8179869277294705,6,116,5.067272810680765,0.03200000000000001,best_improving
+prelu,linear,gaussianized,Huber,cpu,3,3,6,116,5.067272810680765,5,148,5.177341472162162,0.025600000000000008,"annealed_worse(prob=0.4281, draw=0.2885)"
+prelu,linear,gaussianized,Huber,cpu,3,4,5,148,5.177341472162162,5,180,4.913878957360993,0.02048000000000001,best_improving
+prelu,linear,gaussianized,Huber,cpu,3,5,5,180,4.913878957360993,6,212,4.640396791311338,0.016384000000000006,best_improving
+prelu,linear,gaussianized,Huber,cpu,3,6,6,212,4.640396791311338,7,196,4.627689167711194,0.013107200000000006,best_improving
+prelu,linear,gaussianized,Huber,cpu,3,7,7,196,4.627689167711194,8,228,4.587059374480997,0.010485760000000005,best_improving

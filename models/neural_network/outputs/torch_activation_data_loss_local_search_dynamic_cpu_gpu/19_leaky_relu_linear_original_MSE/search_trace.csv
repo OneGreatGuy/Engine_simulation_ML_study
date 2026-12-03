@@ -1,0 +1,18 @@
+activation,output_activation,data_mode,loss_name,worker_name,start_idx,step_idx,current_depth,current_width,current_val_rmse,next_depth,next_width,next_val_rmse,temperature,move_reason
+leaky_relu,linear,original,MSE,gpu,0,0,9,104,6.346964285252767,8,136,6.123242582972182,0.05,best_improving
+leaky_relu,linear,original,MSE,gpu,1,0,4,56,11.404119312178242,5,88,8.084499082885825,0.05,best_improving
+leaky_relu,linear,original,MSE,gpu,1,1,5,88,8.084499082885825,4,120,8.15341055678159,0.04000000000000001,"annealed_worse(prob=0.8081, draw=0.3664)"
+leaky_relu,linear,original,MSE,gpu,1,2,4,120,8.15341055678159,6,120,6.700956333385899,0.03200000000000001,best_improving
+leaky_relu,linear,original,MSE,gpu,1,3,6,120,6.700956333385899,7,120,6.755834017668417,0.025600000000000008,"annealed_worse(prob=0.7262, draw=0.0616)"
+leaky_relu,linear,original,MSE,gpu,1,4,7,120,6.755834017668417,8,136,6.123242582972182,0.02048000000000001,best_improving
+leaky_relu,linear,original,MSE,gpu,1,5,8,136,6.123242582972182,9,152,6.1982062885244416,0.016384000000000006,"annealed_worse(prob=0.4737, draw=0.0971)"
+leaky_relu,linear,original,MSE,gpu,2,0,10,144,6.457864441688336,9,176,5.950344665700219,0.05,best_improving
+leaky_relu,linear,original,MSE,gpu,2,1,9,176,5.950344665700219,9,192,5.845745535349061,0.04000000000000001,best_improving
+leaky_relu,linear,original,MSE,gpu,2,2,9,192,5.845745535349061,8,160,5.933504571215561,0.03200000000000001,"annealed_worse(prob=0.6255, draw=0.1953)"
+leaky_relu,linear,original,MSE,gpu,3,0,4,20,15.588812174151979,5,52,9.651419472066596,0.05,best_improving
+leaky_relu,linear,original,MSE,gpu,3,1,5,52,9.651419472066596,6,84,7.222520514425126,0.04000000000000001,best_improving
+leaky_relu,linear,original,MSE,gpu,3,2,6,84,7.222520514425126,7,116,6.751622014991024,0.03200000000000001,best_improving
+leaky_relu,linear,original,MSE,gpu,3,3,7,116,6.751622014991024,7,148,6.174852313976618,0.025600000000000008,fallback_best_improving
+leaky_relu,linear,original,MSE,gpu,3,4,7,148,6.174852313976618,8,180,5.9739112931844405,0.02048000000000001,best_improving
+leaky_relu,linear,original,MSE,gpu,3,5,8,180,5.9739112931844405,8,196,5.851651838566432,0.016384000000000006,best_improving
+leaky_relu,linear,original,MSE,gpu,3,6,8,196,5.851651838566432,10,196,5.797308855833277,0.013107200000000006,best_improving

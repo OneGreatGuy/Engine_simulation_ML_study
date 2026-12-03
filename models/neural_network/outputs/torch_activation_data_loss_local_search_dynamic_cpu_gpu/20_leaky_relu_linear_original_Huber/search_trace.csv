@@ -1,0 +1,12 @@
+activation,output_activation,data_mode,loss_name,worker_name,start_idx,step_idx,current_depth,current_width,current_val_rmse,next_depth,next_width,next_val_rmse,temperature,move_reason
+leaky_relu,linear,original,Huber,cpu,0,0,4,168,5.428582944706675,5,136,4.788025990981106,0.05,best_improving
+leaky_relu,linear,original,Huber,cpu,0,1,5,136,4.788025990981106,5,104,4.965450010731933,0.04000000000000001,"annealed_worse(prob=0.3960, draw=0.3192)"
+leaky_relu,linear,original,Huber,cpu,0,2,5,104,4.965450010731933,5,88,4.781382145512413,0.03200000000000001,best_improving
+leaky_relu,linear,original,Huber,cpu,0,3,5,88,4.781382145512413,7,88,4.79122494060806,0.025600000000000008,"annealed_worse(prob=0.9227, draw=0.1829)"
+leaky_relu,linear,original,Huber,cpu,1,0,9,32,5.749982167553671,8,64,4.806580243223546,0.05,best_improving
+leaky_relu,linear,original,Huber,cpu,1,1,8,64,4.806580243223546,10,64,4.853169682653161,0.04000000000000001,"annealed_worse(prob=0.7848, draw=0.6066)"
+leaky_relu,linear,original,Huber,cpu,2,0,2,196,7.655928607209462,4,196,4.808347104197072,0.05,best_improving
+leaky_relu,linear,original,Huber,cpu,2,1,4,196,4.808347104197072,5,212,4.797707677728912,0.04000000000000001,best_improving
+leaky_relu,linear,original,Huber,cpu,2,2,5,212,4.797707677728912,6,180,4.663037508024034,0.03200000000000001,best_improving
+leaky_relu,linear,original,Huber,cpu,3,0,8,188,5.169125024372431,9,204,4.82310858161648,0.05,best_improving
+leaky_relu,linear,original,Huber,cpu,3,1,9,204,4.82310858161648,10,220,4.965001407024018,0.04000000000000001,"annealed_worse(prob=0.4793, draw=0.2006)"

@@ -1,0 +1,8 @@
+column,bin_center,bin_left,bin_right,real_count,synthetic_count,real_density,synthetic_density,observed_expected_ratio
+exhuast_valve_lift,1.75625,1.7375,1.775,0,6249,0.0,0.024996,0.0
+exhuast_valve_lift,1.79375,1.775,1.8125,0,6131,0.0,0.024524,0.0
+exhuast_valve_lift,1.8312499999999998,1.8125,1.8499999999999999,0,6258,0.0,0.025032,0.0
+exhuast_valve_lift,1.86875,1.8499999999999999,1.8875,0,6249,0.0,0.024996,0.0
+exhuast_valve_lift,1.90625,1.8875,1.925,0,6235,0.0,0.02494,0.0
+exhuast_valve_lift,1.94375,1.925,1.9625,0,6238,0.0,0.024952,0.0
+exhuast_valve_lift,1.98125,1.9625,2.0,0,6309,0.0,0.025236,0.0

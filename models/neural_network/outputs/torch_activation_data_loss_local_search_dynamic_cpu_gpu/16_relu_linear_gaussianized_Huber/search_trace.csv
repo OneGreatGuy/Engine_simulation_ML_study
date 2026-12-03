@@ -1,0 +1,10 @@
+activation,output_activation,data_mode,loss_name,worker_name,start_idx,step_idx,current_depth,current_width,current_val_rmse,next_depth,next_width,next_val_rmse,temperature,move_reason
+relu,linear,gaussianized,Huber,gpu,0,0,10,240,4.861366674688534,9,256,4.962227974854865,0.05,"annealed_worse(prob=0.6604, draw=0.2951)"
+relu,linear,gaussianized,Huber,gpu,1,0,7,200,5.13600721959487,6,200,5.014314508622839,0.05,best_improving
+relu,linear,gaussianized,Huber,gpu,2,0,9,244,7.937928664831343,9,256,4.962227974854865,0.05,best_improving
+relu,linear,gaussianized,Huber,gpu,2,1,9,256,4.962227974854865,10,240,4.861366674688534,0.04000000000000001,best_improving
+relu,linear,gaussianized,Huber,gpu,3,0,9,156,5.653972938986099,10,172,5.707621759613959,0.05,"annealed_worse(prob=0.8271, draw=0.5903)"
+relu,linear,gaussianized,Huber,gpu,3,1,10,172,5.707621759613959,9,172,5.155059261658373,0.04000000000000001,best_improving
+relu,linear,gaussianized,Huber,gpu,3,2,9,172,5.155059261658373,8,140,5.103348742430941,0.03200000000000001,fallback_best_improving
+relu,linear,gaussianized,Huber,gpu,3,3,8,140,5.103348742430941,7,172,5.118731995420462,0.025600000000000008,"annealed_worse(prob=0.8889, draw=0.4831)"
+relu,linear,gaussianized,Huber,gpu,3,4,7,172,5.118731995420462,7,188,4.916258604683409,0.02048000000000001,best_improving

@@ -1,0 +1,18 @@
+activation,output_activation,data_mode,loss_name,worker_name,start_idx,step_idx,current_depth,current_width,current_val_rmse,next_depth,next_width,next_val_rmse,temperature,move_reason
+relu,linear,original,MAE,gpu,0,0,3,200,9.090043396866095,4,232,7.071007801224306,0.05,best_improving
+relu,linear,original,MAE,gpu,0,1,4,232,7.071007801224306,6,232,6.349260889235356,0.04000000000000001,best_improving
+relu,linear,original,MAE,gpu,0,2,6,232,6.349260889235356,7,200,6.111134952658229,0.03200000000000001,best_improving
+relu,linear,original,MAE,gpu,0,3,7,200,6.111134952658229,9,200,5.995481672424479,0.025600000000000008,best_improving
+relu,linear,original,MAE,gpu,1,0,5,208,7.0555547369124625,6,240,6.105521543167353,0.05,best_improving
+relu,linear,original,MAE,gpu,1,1,6,240,6.105521543167353,7,240,5.938954300085367,0.04000000000000001,best_improving
+relu,linear,original,MAE,gpu,2,0,5,104,8.946115038247486,5,136,7.125349741916072,0.05,best_improving
+relu,linear,original,MAE,gpu,2,1,5,136,7.125349741916072,7,136,6.84453286300326,0.04000000000000001,best_improving
+relu,linear,original,MAE,gpu,2,2,7,136,6.84453286300326,6,168,6.959484624373332,0.03200000000000001,"annealed_worse(prob=0.5917, draw=0.3134)"
+relu,linear,original,MAE,gpu,2,3,6,168,6.959484624373332,7,200,6.111134952658229,0.025600000000000008,best_improving
+relu,linear,original,MAE,gpu,2,4,7,200,6.111134952658229,9,200,5.995481672424479,0.02048000000000001,best_improving
+relu,linear,original,MAE,gpu,3,0,10,144,6.529030678717451,10,160,6.236121443487124,0.05,best_improving
+relu,linear,original,MAE,gpu,3,1,10,160,6.236121443487124,10,192,6.24083144829296,0.04000000000000001,"annealed_worse(prob=0.9813, draw=0.8829)"
+relu,linear,original,MAE,gpu,3,2,10,192,6.24083144829296,9,224,6.090049023292588,0.03200000000000001,best_improving
+relu,linear,original,MAE,gpu,3,3,9,224,6.090049023292588,8,224,6.235024447912618,0.025600000000000008,"annealed_worse(prob=0.3946, draw=0.1579)"
+relu,linear,original,MAE,gpu,3,4,8,224,6.235024447912618,7,240,5.938954300085367,0.02048000000000001,best_improving
+relu,linear,original,MAE,gpu,3,5,7,240,5.938954300085367,8,240,5.951687704968362,0.016384000000000006,"annealed_worse(prob=0.8773, draw=0.5545)"

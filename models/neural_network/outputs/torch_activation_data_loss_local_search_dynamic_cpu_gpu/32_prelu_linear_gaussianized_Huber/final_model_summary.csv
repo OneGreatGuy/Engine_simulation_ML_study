@@ -1,0 +1,2 @@
+activation,output_activation,data_mode,loss_name,worker_name,depth,hidden_layer_size,hidden_layer_sizes,epochs_ran,train_mse,train_rmse,train_mae,train_r2,val_mse,val_rmse,val_mae,val_r2,test_mse,test_rmse,test_mae,test_r2
+prelu,linear,gaussianized,Huber,cpu,7,252,"(252, 252, 252, 252, 252, 252, 252)",262,13.534346530728927,3.6789056159038553,2.6073704364242256,0.9618128955829854,17.672084500698478,4.203817848182587,2.8454445063192275,0.9502727143865952,16.830609493068184,4.102512582926247,2.837854560279824,0.9518840461925798

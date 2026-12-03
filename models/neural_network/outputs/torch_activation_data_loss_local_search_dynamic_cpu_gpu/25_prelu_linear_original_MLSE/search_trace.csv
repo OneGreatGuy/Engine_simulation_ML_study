@@ -1,0 +1,18 @@
+activation,output_activation,data_mode,loss_name,worker_name,start_idx,step_idx,current_depth,current_width,current_val_rmse,next_depth,next_width,next_val_rmse,temperature,move_reason
+prelu,linear,original,MLSE,gpu,0,0,10,36,39.23548120040046,10,68,8.799378941217986,0.05,best_improving
+prelu,linear,original,MLSE,gpu,0,1,10,68,8.799378941217986,9,100,7.814835391931357,0.04000000000000001,best_improving
+prelu,linear,original,MLSE,gpu,0,2,9,100,7.814835391931357,10,116,7.527027903484804,0.03200000000000001,best_improving
+prelu,linear,original,MLSE,gpu,0,3,10,116,7.527027903484804,9,116,7.660611611187429,0.025600000000000008,"annealed_worse(prob=0.4999, draw=0.2362)"
+prelu,linear,original,MLSE,gpu,0,4,9,116,7.660611611187429,8,148,7.30333003216177,0.02048000000000001,best_improving
+prelu,linear,original,MLSE,gpu,0,5,8,148,7.30333003216177,9,164,7.088926101887945,0.016384000000000006,best_improving
+prelu,linear,original,MLSE,gpu,0,6,9,164,7.088926101887945,8,196,7.102756441188322,0.013107200000000006,"annealed_worse(prob=0.8617, draw=0.1767)"
+prelu,linear,original,MLSE,gpu,0,7,8,196,7.102756441188322,9,228,7.066803266483281,0.010485760000000005,best_improving
+prelu,linear,original,MLSE,gpu,1,0,10,184,7.582538758934291,10,168,6.909908988486812,0.05,best_improving
+prelu,linear,original,MLSE,gpu,2,0,5,112,39.11444803069562,4,80,39.12128283080173,0.05,"annealed_worse(prob=0.9965, draw=0.4177)"
+prelu,linear,original,MLSE,gpu,2,1,4,80,39.12128283080173,5,48,39.1409947988029,0.04000000000000001,"annealed_worse(prob=0.9875, draw=0.8933)"
+prelu,linear,original,MLSE,gpu,2,2,5,48,39.1409947988029,5,64,12.820398792531204,0.03200000000000001,best_improving
+prelu,linear,original,MLSE,gpu,3,0,8,152,7.33598911982245,8,184,7.439066904068402,0.05,"annealed_worse(prob=0.7550, draw=0.2813)"
+prelu,linear,original,MLSE,gpu,3,1,8,184,7.439066904068402,7,200,7.164938037938033,0.04000000000000001,best_improving
+prelu,linear,original,MLSE,gpu,3,2,7,200,7.164938037938033,8,232,7.057082765176316,0.03200000000000001,fallback_best_improving
+prelu,linear,original,MLSE,gpu,3,3,8,232,7.057082765176316,9,248,6.9333526487482,0.025600000000000008,best_improving
+prelu,linear,original,MLSE,gpu,3,4,9,248,6.9333526487482,8,248,6.974230178543742,0.02048000000000001,"annealed_worse(prob=0.7499, draw=0.0243)"
